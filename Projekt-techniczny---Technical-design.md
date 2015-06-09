@@ -17,10 +17,15 @@ Signpost jest lekką kliencką biblioteką OAuth dla języka JAVA. Jest to łatw
 
 Signpost is a light-weight client-side OAuth library for Java. It is the easy and intuitive solution for signing HTTP messages on the Java platform in conformance with the OAuth Core 1.0a standard. Signpost follows a modular and flexible design, allowing you to combine it with different HTTP messaging layers.
 
-### [SlidingMenu](https://github.com/jfeinstein10/SlidingMenu)
-SlidingMenu jest Open Sourcową Androidową biblioteką pozwalającą na łatwe staworzenie aplikacji z wysuwanym bocznym menu jak w popularnych aplikacjach: Google+, YouTube czy Facebook.
+### [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer)
+Dzięki bibliotece MaterialDrawer możemy bardzo łatwo dodać wysuwane menu do aplikacji. Może być łatwo dostosowywany i umożliwia dodanie nagłówka zawierającego przełacznik profili.
 
-SlidingMenu is an Open Source Android library that allows developers to easily create applications with sliding menus like those made popular in the Google+, YouTube, and Facebook apps.
+The MaterialDrawer library aims to provide the easiest possible implementation of a navigation drawer for your application. It provides a great amount of out of the box customizations and also includes an easy to use header which can be used as AccountSwitcher.
+
+### [Picasso](http://square.github.io/picasso/)
+Biblioteka do pobierania i cachowania obrazków.
+
+A powerful image downloading and caching library for Android.
 
 ### [Android Support Library](http://developer.android.com/tools/support-library/index.html)
 Android Support Library jest zbiorem bibliotek wprowadzających wsteczną kompatybiloność ze starszymi wersjami API Androida, jak również dodają funkcje, które są dostępne tylko za pośrednictwem interfejsów API biblioteki. Każda z bibliotek jest wstecznie zgodna z określonym poziomie API Androida. Oznacza to, że aplikacje mogą korzystać z funkcji bibliotecznych i nadal być zgodne z urządzeniami z systemem Android 1.6 (API poziom 4) i w górę.
@@ -31,5 +36,10 @@ The Android Support Library package is a set of code libraries that provide back
 MaterialLibrary jest Open Sourcową Androidową biblioteką, która pozwala na używanie komponentów dostępnych w schemacie _Material Design_ promowanym przez Google, w wersjach Androida niższych niż Lolipop.
 
 MaterialLibrary is an Open Source Android library that back-port Material Design components to pre-Lolipop Android.
+
+### [Android-Iconics](https://github.com/mikepenz/Android-Iconics)
+Biblioteka pozwala na użycie alternatywnych iconfontów w aplikacji.
+
+Android-Iconics is a library to use (almost) any alternative iconfont in your projects. It allows you to add any Android-Iconics compatible typeface-library-addon to your project and you are able to start using that font.
 
 
